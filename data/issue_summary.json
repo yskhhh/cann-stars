@@ -11,29 +11,36 @@
       "name": "cann-local-lm",
       "path": "cann/cann-local-lm",
       "avg_days": 3.7,
-      "closed": 38,
-      "opened": 13
-    },
-    {
-      "name": "ops-cv",
-      "path": "cann/ops-cv",
-      "avg_days": 4.1,
-      "closed": 2016,
-      "opened": 135
+      "closed": 39,
+      "opened": 17
     },
     {
       "name": "ops-fft",
       "path": "cann/ops-fft",
       "avg_days": 4.1,
-      "closed": 431,
-      "opened": 13
+      "closed": 434,
+      "opened": 18
+    },
+    {
+      "name": "ops-cv",
+      "path": "cann/ops-cv",
+      "avg_days": 4.2,
+      "closed": 2066,
+      "opened": 165
     },
     {
       "name": "ops-solver",
       "path": "cann/ops-solver",
       "avg_days": 4.3,
-      "closed": 664,
-      "opened": 7
+      "closed": 667,
+      "opened": 13
+    },
+    {
+      "name": "sip",
+      "path": "cann/sip",
+      "avg_days": 4.3,
+      "closed": 561,
+      "opened": 9
     },
     {
       "name": "multimodal-benchmark",
@@ -43,32 +50,32 @@
       "opened": 30
     },
     {
-      "name": "sip",
-      "path": "cann/sip",
-      "avg_days": 4.4,
-      "closed": 533,
-      "opened": 33
-    },
-    {
-      "name": "opbase",
-      "path": "cann/opbase",
-      "avg_days": 5.7,
-      "closed": 612,
-      "opened": 59
-    },
-    {
       "name": "npu-simulator",
       "path": "cann/npu-simulator",
       "avg_days": 5.9,
       "closed": 71,
-      "opened": 6
+      "opened": 12
+    },
+    {
+      "name": "opbase",
+      "path": "cann/opbase",
+      "avg_days": 5.9,
+      "closed": 632,
+      "opened": 42
+    },
+    {
+      "name": "bio-ops-molecule",
+      "path": "cann/bio-ops-molecule",
+      "avg_days": 6.0,
+      "closed": 5,
+      "opened": 7
     },
     {
       "name": "ops-transformer",
       "path": "cann/ops-transformer",
-      "avg_days": 6.4,
-      "closed": 7893,
-      "opened": 881
+      "avg_days": 6.5,
+      "closed": 8045,
+      "opened": 782
     },
     {
       "name": "atvc",
@@ -82,77 +89,77 @@
       "path": "cann/mat-chem-sim-pred",
       "avg_days": 6.9,
       "closed": 21,
-      "opened": 22
-    },
-    {
-      "name": "ops-nn",
-      "path": "cann/ops-nn",
-      "avg_days": 7.0,
-      "closed": 8808,
-      "opened": 1415
+      "opened": 23
     },
     {
       "name": "runtime",
       "path": "cann/runtime",
       "avg_days": 7.1,
-      "closed": 1384,
-      "opened": 70
+      "closed": 1390,
+      "opened": 64
+    },
+    {
+      "name": "ops-nn",
+      "path": "cann/ops-nn",
+      "avg_days": 7.3,
+      "closed": 9318,
+      "opened": 1033
     },
     {
       "name": "pto-isa",
       "path": "cann/pto-isa",
-      "avg_days": 7.4,
-      "closed": 709,
-      "opened": 162
+      "avg_days": 7.5,
+      "closed": 714,
+      "opened": 157
     },
     {
       "name": "ops-tilelang",
       "path": "cann/ops-tilelang",
       "avg_days": 7.7,
       "closed": 17,
-      "opened": 8
+      "opened": 9
     },
     {
       "name": "ops-ras",
       "path": "cann/ops-ras",
       "avg_days": 7.8,
       "closed": 50,
-      "opened": 103
+      "opened": 104
     },
     {
       "name": "ops-blas",
       "path": "cann/ops-blas",
-      "avg_days": 8.6,
-      "closed": 1213,
-      "opened": 89
-    },
-    {
-      "name": "amct",
-      "path": "cann/amct",
-      "avg_days": 9.0,
-      "closed": 348,
-      "opened": 28
+      "avg_days": 8.4,
+      "closed": 1240,
+      "opened": 95
     },
     {
       "name": "catccos",
       "path": "cann/catccos",
-      "avg_days": 9.0,
-      "closed": 123,
-      "opened": 10
+      "avg_days": 8.7,
+      "closed": 128,
+      "opened": 7
+    },
+    {
+      "name": "amct",
+      "path": "cann/amct",
+      "avg_days": 8.9,
+      "closed": 354,
+      "opened": 23
     },
     {
       "name": "ops-math",
       "path": "cann/ops-math",
       "avg_days": 9.2,
-      "closed": 4718,
-      "opened": 502
+      "closed": 4749,
+      "opened": 523
     },
     {
       "name": "catlass",
       "path": "cann/catlass",
-      "avg_days": 9.9,
-      "closed": 1075,
-      "opened": 98
+      "avg_days": 9.7,
+      "closed": 1119,
+      "opened": 62
     },
     {
       "name": "asnumpy-docs",
@@ -169,32 +176,25 @@
       "opened": 3
     },
     {
-      "name": "asc-comm",
-      "path": "cann/asc-comm",
-      "avg_days": 10.1,
-      "closed": 209,
-      "opened": 21
-    },
-    {
       "name": "asc-devkit",
       "path": "cann/asc-devkit",
-      "avg_days": 10.3,
-      "closed": 1969,
-      "opened": 288
+      "avg_days": 10.1,
+      "closed": 2031,
+      "opened": 245
     },
     {
       "name": "cann-samples",
       "path": "cann/cann-samples",
       "avg_days": 10.3,
       "closed": 399,
-      "opened": 39
+      "opened": 48
     },
     {
       "name": "ops-sparse",
       "path": "cann/ops-sparse",
       "avg_days": 10.5,
-      "closed": 411,
-      "opened": 36
+      "closed": 413,
+      "opened": 34
     },
     {
       "name": "metadef",
@@ -208,7 +208,7 @@
       "path": "cann/ops-multimodal-fusion",
       "avg_days": 10.7,
       "closed": 49,
-      "opened": 33
+      "opened": 34
     },
     {
       "name": "xla-npu",
@@ -221,85 +221,92 @@
       "name": "graph-autofusion",
       "path": "cann/graph-autofusion",
       "avg_days": 10.8,
-      "closed": 411,
-      "opened": 89
+      "closed": 422,
+      "opened": 79
     },
     {
       "name": "pyasc",
       "path": "cann/pyasc",
       "avg_days": 10.9,
-      "closed": 135,
-      "opened": 21
+      "closed": 140,
+      "opened": 17
+    },
+    {
+      "name": "asc-comm",
+      "path": "cann/asc-comm",
+      "avg_days": 11.0,
+      "closed": 212,
+      "opened": 20
     },
     {
       "name": "hccl",
       "path": "cann/hccl",
-      "avg_days": 11.3,
-      "closed": 922,
-      "opened": 75
+      "avg_days": 11.2,
+      "closed": 927,
+      "opened": 76
+    },
+    {
+      "name": "ops-test-kit",
+      "path": "cann/ops-test-kit",
+      "avg_days": 11.4,
+      "closed": 513,
+      "opened": 42
     },
     {
       "name": "hixl",
       "path": "cann/hixl",
       "avg_days": 11.5,
-      "closed": 928,
-      "opened": 73
-    },
-    {
-      "name": "ops-test-kit",
-      "path": "cann/ops-test-kit",
-      "avg_days": 11.5,
-      "closed": 508,
-      "opened": 40
-    },
-    {
-      "name": "cannbot",
-      "path": "cann/cannbot",
-      "avg_days": 11.6,
-      "closed": 145,
-      "opened": 117
-    },
-    {
-      "name": "ops-tensor",
-      "path": "cann/ops-tensor",
-      "avg_days": 11.6,
-      "closed": 365,
-      "opened": 73
+      "closed": 936,
+      "opened": 66
     },
     {
       "name": "cannbot-dsl",
       "path": "cann/cannbot-dsl",
       "avg_days": 11.7,
-      "closed": 141,
-      "opened": 177
+      "closed": 143,
+      "opened": 176
+    },
+    {
+      "name": "cannbot",
+      "path": "cann/cannbot",
+      "avg_days": 11.7,
+      "closed": 147,
+      "opened": 120
+    },
+    {
+      "name": "ops-tensor",
+      "path": "cann/ops-tensor",
+      "avg_days": 11.8,
+      "closed": 369,
+      "opened": 72
     },
     {
       "name": "asc-tools",
       "path": "cann/asc-tools",
-      "avg_days": 12.0,
-      "closed": 294,
-      "opened": 58
+      "avg_days": 12.1,
+      "closed": 309,
+      "opened": 43
     },
     {
       "name": "shmem",
       "path": "cann/shmem",
       "avg_days": 12.3,
-      "closed": 822,
-      "opened": 35
+      "closed": 824,
+      "opened": 36
     },
     {
       "name": "ascend-transformer-boost",
       "path": "cann/ascend-transformer-boost",
       "avg_days": 12.7,
-      "closed": 572,
-      "opened": 102
+      "closed": 574,
+      "opened": 105
     },
     {
       "name": "cannbot-sentry",
       "path": "cann/cannbot-sentry",
-      "avg_days": 12.8,
-      "closed": 130,
-      "opened": 40
+      "avg_days": 12.7,
+      "closed": 131,
+      "opened": 39
     },
     {
       "name": "driver",
@@ -319,15 +326,15 @@
       "name": "ge",
       "path": "cann/ge",
       "avg_days": 14.0,
-      "closed": 822,
-      "opened": 75
+      "closed": 831,
+      "opened": 73
     },
     {
       "name": "hcomm",
       "path": "cann/hcomm",
-      "avg_days": 14.0,
-      "closed": 1218,
-      "opened": 149
+      "avg_days": 14.1,
+      "closed": 1228,
+      "opened": 150
     },
     {
       "name": "tensorflow",
@@ -340,29 +347,29 @@
       "name": "pypto",
       "path": "cann/pypto",
       "avg_days": 14.3,
-      "closed": 3666,
-      "opened": 200
+      "closed": 3670,
+      "opened": 210
     },
     {
       "name": "oam-tools",
       "path": "cann/oam-tools",
       "avg_days": 14.6,
-      "closed": 407,
-      "opened": 50
+      "closed": 408,
+      "opened": 54
     },
     {
       "name": "cann-outreach",
       "path": "cann/cann-outreach",
       "avg_days": 14.7,
       "closed": 1728,
-      "opened": 387
+      "opened": 398
     },
     {
       "name": "pypto-gym",
       "path": "cann/pypto-gym",
-      "avg_days": 14.7,
-      "closed": 295,
-      "opened": 116
+      "avg_days": 15.2,
+      "closed": 298,
+      "opened": 115
     },
     {
       "name": "oil-gas-ops-prospect",
@@ -372,18 +379,18 @@
       "opened": 35
     },
     {
-      "name": "torchtitan-npu",
-      "path": "cann/torchtitan-npu",
-      "avg_days": 17.6,
-      "closed": 198,
-      "opened": 25
-    },
-    {
       "name": "cann-bench",
       "path": "cann/cann-bench",
-      "avg_days": 18.1,
-      "closed": 312,
-      "opened": 132
+      "avg_days": 18.0,
+      "closed": 313,
+      "opened": 133
+    },
+    {
+      "name": "torchtitan-npu",
+      "path": "cann/torchtitan-npu",
+      "avg_days": 18.0,
+      "closed": 203,
+      "opened": 22
     },
     {
       "name": "pypto-vscode",
@@ -393,6 +400,13 @@
       "opened": 3
     },
     {
+      "name": "triton-inference-server-ge-backend",
+      "path": "cann/triton-inference-server-ge-backend",
+      "avg_days": 18.9,
+      "closed": 74,
+      "opened": 2
+    },
+    {
       "name": "community",
       "path": "cann/community",
       "avg_days": 19.2,
@@ -400,25 +414,25 @@
       "opened": 39
     },
     {
-      "name": "triton-inference-server-ge-backend",
-      "path": "cann/triton-inference-server-ge-backend",
-      "avg_days": 19.2,
-      "closed": 73,
-      "opened": 2
-    },
-    {
       "name": "cannbot-knowledge",
       "path": "cann/cannbot-knowledge",
-      "avg_days": 19.5,
-      "closed": 68,
-      "opened": 64
+      "avg_days": 20.1,
+      "closed": 69,
+      "opened": 67
     },
     {
       "name": "cannbot-skills",
       "path": "cann/cannbot-skills",
-      "avg_days": 21.2,
-      "closed": 974,
-      "opened": 159
+      "avg_days": 21.1,
+      "closed": 978,
+      "opened": 163
+    },
+    {
+      "name": "ops-gnn",
+      "path": "cann/ops-gnn",
+      "avg_days": 21.3,
+      "closed": 282,
+      "opened": 20
     },
     {
       "name": "atvoss",
@@ -426,13 +440,6 @@
       "avg_days": 21.6,
       "closed": 41,
       "opened": 34
-    },
-    {
-      "name": "ops-gnn",
-      "path": "cann/ops-gnn",
-      "avg_days": 21.7,
-      "closed": 269,
-      "opened": 25
     },
     {
       "name": "cann-recipes-spatial-intelligence",
@@ -460,56 +467,56 @@
       "path": "cann/asc-vscode",
       "avg_days": 25.0,
       "closed": 18,
-      "opened": 2
+      "opened": 4
     },
     {
       "name": "docs",
       "path": "cann/docs",
-      "avg_days": 26.0,
-      "closed": 83,
-      "opened": 13
+      "avg_days": 25.1,
+      "closed": 87,
+      "opened": 9
+    },
+    {
+      "name": "gauss-splat",
+      "path": "cann/gauss-splat",
+      "avg_days": 25.7,
+      "closed": 72,
+      "opened": 14
     },
     {
       "name": "cann-learning-hub",
       "path": "cann/cann-learning-hub",
       "avg_days": 26.3,
       "closed": 1029,
-      "opened": 43
-    },
-    {
-      "name": "gauss-splat",
-      "path": "cann/gauss-splat",
-      "avg_days": 26.3,
-      "closed": 62,
-      "opened": 24
+      "opened": 46
     },
     {
       "name": "ascend-boost-comm",
       "path": "cann/ascend-boost-comm",
       "avg_days": 27.8,
       "closed": 108,
-      "opened": 11
+      "opened": 13
     },
     {
       "name": "infrastructure",
       "path": "cann/infrastructure",
-      "avg_days": 28.2,
-      "closed": 428,
-      "opened": 81
+      "avg_days": 28.0,
+      "closed": 433,
+      "opened": 79
     },
     {
       "name": "cann-recipes-infer",
       "path": "cann/cann-recipes-infer",
-      "avg_days": 28.5,
-      "closed": 456,
-      "opened": 111
+      "avg_days": 28.4,
+      "closed": 464,
+      "opened": 104
     },
     {
       "name": "ops-rand",
       "path": "cann/ops-rand",
       "avg_days": 29.6,
       "closed": 45,
-      "opened": 2
+      "opened": 3
     },
     {
       "name": "cann-spack-package",
@@ -526,18 +533,18 @@
       "opened": 99
     },
     {
-      "name": "cann-recipes-train",
-      "path": "cann/cann-recipes-train",
-      "avg_days": 34.6,
-      "closed": 146,
-      "opened": 30
-    },
-    {
       "name": "cmake",
       "path": "cann/cmake",
-      "avg_days": 34.9,
-      "closed": 117,
+      "avg_days": 34.1,
+      "closed": 120,
       "opened": 10
+    },
+    {
+      "name": "cann-recipes-train",
+      "path": "cann/cann-recipes-train",
+      "avg_days": 34.8,
+      "closed": 147,
+      "opened": 32
     },
     {
       "name": "release-management",
@@ -563,9 +570,9 @@
     {
       "name": "ops-collections",
       "path": "cann/ops-collections",
-      "avg_days": 46.4,
-      "closed": 137,
-      "opened": 2
+      "avg_days": 44.8,
+      "closed": 142,
+      "opened": 4
     },
     {
       "name": "cann-ops-competitions",
@@ -575,5 +582,5 @@
       "opened": 82
     }
   ],
-  "generated_at": "2026-11-28"
+  "generated_at": "2026-11-29"
 }
