@@ -1,9 +1,673 @@
 [
   {
-    "iid": 7981,
+    "iid": 8064,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "bynshard"
+  },
+  {
+    "iid": 8063,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liangjinxuan-2026"
+  },
+  {
+    "iid": 8062,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhangxiangjie"
+  },
+  {
+    "iid": 8061,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "hwwangmingjun"
+  },
+  {
+    "iid": 8060,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "chengding888"
+  },
+  {
+    "iid": 8059,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "hwwangmingjun"
+  },
+  {
+    "iid": 8058,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "lyz0328"
+  },
+  {
+    "iid": 8057,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "HuYiSheng01"
+  },
+  {
+    "iid": 8056,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "LordOfMysteries"
+  },
+  {
+    "iid": 8055,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "chengding888"
+  },
+  {
+    "iid": 8054,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "pan-boyi"
+  },
+  {
+    "iid": 8053,
+    "state": "closed",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "2026-12-02",
+    "author": "bynshard"
+  },
+  {
+    "iid": 8052,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wuzhongxin"
+  },
+  {
+    "iid": 8051,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "hwwangmingjun"
+  },
+  {
+    "iid": 8050,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "xiefangming"
+  },
+  {
+    "iid": 8049,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "xiefangming"
+  },
+  {
+    "iid": 8048,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "h9718w"
+  },
+  {
+    "iid": 8047,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "rhineriver23"
+  },
+  {
+    "iid": 8046,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhiweiyuan"
+  },
+  {
+    "iid": 8045,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "rhineriver23"
+  },
+  {
+    "iid": 8044,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "tsungl4"
+  },
+  {
+    "iid": 8043,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "wuzhongxin"
+  },
+  {
+    "iid": 8042,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "sunhaoxuan2024"
+  },
+  {
+    "iid": 8041,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liuyu205"
+  },
+  {
+    "iid": 8040,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "HuYiSheng01"
+  },
+  {
+    "iid": 8039,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "chai-hw"
+  },
+  {
+    "iid": 8038,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "chai-hw"
+  },
+  {
+    "iid": 8037,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "GitCode_xixi"
+  },
+  {
+    "iid": 8036,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "dingbo929"
+  },
+  {
+    "iid": 8035,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "dingbo929"
+  },
+  {
+    "iid": 8034,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "HuYiSheng01"
+  },
+  {
+    "iid": 8033,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "z_noahor"
+  },
+  {
+    "iid": 8032,
+    "state": "closed",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "2026-12-02",
+    "author": "z_noahor"
+  },
+  {
+    "iid": 8031,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "xinlei_0321"
+  },
+  {
+    "iid": 8030,
+    "state": "merged",
+    "created_at": "2026-12-02",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "fafafafafa"
+  },
+  {
+    "iid": 8029,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "bynshard"
+  },
+  {
+    "iid": 8028,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "bynshard"
+  },
+  {
+    "iid": 8027,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "h9718w"
+  },
+  {
+    "iid": 8026,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "JerryJiao0628"
+  },
+  {
+    "iid": 8025,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gxhgxh2475698"
+  },
+  {
+    "iid": 8024,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gxhgxh2475698"
+  },
+  {
+    "iid": 8023,
+    "state": "opened",
+    "created_at": "2026-12-02",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gxhgxh2475698"
+  },
+  {
+    "iid": 8022,
     "state": "opened",
     "created_at": "2026-12-01",
     "merged_at": "",
+    "closed_at": "",
+    "author": "GitCode_xixi"
+  },
+  {
+    "iid": 8021,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "liuyu205"
+  },
+  {
+    "iid": 8020,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wuzhongxin"
+  },
+  {
+    "iid": 8019,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF"
+  },
+  {
+    "iid": 8018,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF"
+  },
+  {
+    "iid": 8017,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "GitCode_xixi"
+  },
+  {
+    "iid": 8016,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "sunhaoxuan2024"
+  },
+  {
+    "iid": 8015,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "hwwangmingjun"
+  },
+  {
+    "iid": 8014,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF"
+  },
+  {
+    "iid": 8013,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF"
+  },
+  {
+    "iid": 8012,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "gcw_5iv7qIRF"
+  },
+  {
+    "iid": 8011,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "fafafafafa"
+  },
+  {
+    "iid": 8010,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "W4termy"
+  },
+  {
+    "iid": 8009,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "wangqun23"
+  },
+  {
+    "iid": 8008,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "h9718w"
+  },
+  {
+    "iid": 8007,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "chen-yongkang16"
+  },
+  {
+    "iid": 8006,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-01",
+    "closed_at": "",
+    "author": "songyangyang18"
+  },
+  {
+    "iid": 8005,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-01",
+    "closed_at": "",
+    "author": "rhineriver23"
+  },
+  {
+    "iid": 8004,
+    "state": "closed",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "2026-12-02",
+    "author": "pan-boyi"
+  },
+  {
+    "iid": 8003,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wangbing110"
+  },
+  {
+    "iid": 8002,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "chengding888"
+  },
+  {
+    "iid": 8001,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-01",
+    "closed_at": "",
+    "author": "huangyuqian"
+  },
+  {
+    "iid": 8000,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "wuzhongxin"
+  },
+  {
+    "iid": 7999,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Creeeeper"
+  },
+  {
+    "iid": 7998,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "rongziran"
+  },
+  {
+    "iid": 7997,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "Creeeeper"
+  },
+  {
+    "iid": 7996,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "hwwangmingjun"
+  },
+  {
+    "iid": 7995,
+    "state": "closed",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "2026-12-01",
+    "author": "Creeeeper"
+  },
+  {
+    "iid": 7994,
+    "state": "closed",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "2026-12-01",
+    "author": "Creeeeper"
+  },
+  {
+    "iid": 7993,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "W4termy"
+  },
+  {
+    "iid": 7992,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "W4termy"
+  },
+  {
+    "iid": 7991,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "zhengyaoff12"
+  },
+  {
+    "iid": 7990,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "wangqun23"
+  },
+  {
+    "iid": 7989,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "duanhaotian"
+  },
+  {
+    "iid": 7988,
+    "state": "closed",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "2026-12-01",
+    "author": "rhineriver23"
+  },
+  {
+    "iid": 7987,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-01",
+    "closed_at": "",
+    "author": "chai-hw"
+  },
+  {
+    "iid": 7986,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-02",
+    "closed_at": "",
+    "author": "HuYiSheng01"
+  },
+  {
+    "iid": 7985,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-01",
+    "closed_at": "",
+    "author": "rhineriver23"
+  },
+  {
+    "iid": 7984,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-01",
+    "closed_at": "",
+    "author": "chengding888"
+  },
+  {
+    "iid": 7983,
+    "state": "opened",
+    "created_at": "2026-12-01",
+    "merged_at": "",
+    "closed_at": "",
+    "author": "duanhaotian"
+  },
+  {
+    "iid": 7982,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-01",
+    "closed_at": "",
+    "author": "hsqnb"
+  },
+  {
+    "iid": 7981,
+    "state": "merged",
+    "created_at": "2026-12-01",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "chengding888"
   },
@@ -17,90 +681,90 @@
   },
   {
     "iid": 7979,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "xiefangming"
   },
   {
     "iid": 7978,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "xiefangming"
   },
   {
     "iid": 7977,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "nanguag"
   },
   {
     "iid": 7976,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "fangrui_32"
   },
   {
     "iid": 7975,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-02",
     "closed_at": "",
     "author": "chen-yongkang16"
   },
   {
     "iid": 7974,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "nanguag"
   },
   {
     "iid": 7973,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-02",
     "closed_at": "",
     "author": "liuyu205"
   },
   {
     "iid": 7972,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "fangrui_32"
   },
   {
     "iid": 7971,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "quadrate"
   },
   {
     "iid": 7970,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "zhiweiyuan"
   },
   {
     "iid": 7969,
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-12-01",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-02",
     "author": "ChenYongji123"
   },
   {
@@ -121,9 +785,9 @@
   },
   {
     "iid": 7966,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "xiefangming"
   },
@@ -161,9 +825,9 @@
   },
   {
     "iid": 7961,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-12-01",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "YuYangYang_"
   },
@@ -177,9 +841,9 @@
   },
   {
     "iid": 7959,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-30",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "songyangyang18"
   },
@@ -201,9 +865,9 @@
   },
   {
     "iid": 7956,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-30",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "YuYangYang_"
   },
@@ -225,9 +889,9 @@
   },
   {
     "iid": 7953,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-30",
-    "merged_at": "",
+    "merged_at": "2026-12-02",
     "closed_at": "",
     "author": "liuyu205"
   },
@@ -289,9 +953,9 @@
   },
   {
     "iid": 7945,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-30",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "quadrate"
   },
@@ -345,17 +1009,17 @@
   },
   {
     "iid": 7938,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-30",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "zhaosenqiu"
   },
   {
     "iid": 7937,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-30",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "zhaosenqiu"
   },
@@ -409,9 +1073,9 @@
   },
   {
     "iid": 7930,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-30",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "huangyuqian"
   },
@@ -817,9 +1481,9 @@
   },
   {
     "iid": 7879,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-27",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "wuzhongxin"
   },
@@ -1489,9 +2153,9 @@
   },
   {
     "iid": 7795,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-25",
-    "merged_at": "",
+    "merged_at": "2026-12-01",
     "closed_at": "",
     "author": "wuzhongxin"
   },
@@ -3721,9 +4385,9 @@
   },
   {
     "iid": 7516,
-    "state": "opened",
+    "state": "merged",
     "created_at": "2026-11-12",
-    "merged_at": "",
+    "merged_at": "2026-12-02",
     "closed_at": "",
     "author": "zhengyaoff12"
   },
@@ -8961,10 +9625,10 @@
   },
   {
     "iid": 6861,
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-10",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-01",
     "author": "hanggongmao1"
   },
   {
@@ -9281,10 +9945,10 @@
   },
   {
     "iid": 6821,
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-08",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-01",
     "author": "Ethan_Zou"
   },
   {
@@ -9345,10 +10009,10 @@
   },
   {
     "iid": 6813,
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-10-07",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-01",
     "author": "Ethan_Zou"
   },
   {
@@ -10049,10 +10713,10 @@
   },
   {
     "iid": 6725,
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-09-27",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-01",
     "author": "KaranocaVe"
   },
   {
@@ -10441,10 +11105,10 @@
   },
   {
     "iid": 6676,
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-09-23",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-01",
     "author": "shi-dingkun"
   },
   {
@@ -10457,10 +11121,10 @@
   },
   {
     "iid": 6674,
-    "state": "opened",
+    "state": "closed",
     "created_at": "2026-09-23",
     "merged_at": "",
-    "closed_at": "",
+    "closed_at": "2026-12-01",
     "author": "shi-dingkun"
   },
   {
