@@ -3,114 +3,114 @@
     {
       "name": "ops-transformer",
       "path": "cann/ops-transformer",
-      "merged": 11551,
-      "open": 1170,
-      "total": 12721
+      "merged": 11639,
+      "open": 1179,
+      "total": 12818
     },
     {
       "name": "ops-nn",
       "path": "cann/ops-nn",
-      "merged": 11185,
-      "open": 610,
-      "total": 11795
+      "merged": 11262,
+      "open": 628,
+      "total": 11890
     },
     {
       "name": "cann-outreach",
       "path": "cann/cann-outreach",
-      "merged": 5456,
-      "open": 1068,
-      "total": 6524
+      "merged": 5457,
+      "open": 1102,
+      "total": 6559
     },
     {
       "name": "asc-devkit",
       "path": "cann/asc-devkit",
-      "merged": 5703,
-      "open": 611,
-      "total": 6314
+      "merged": 5730,
+      "open": 617,
+      "total": 6347
     },
     {
       "name": "ops-math",
       "path": "cann/ops-math",
-      "merged": 5175,
-      "open": 761,
-      "total": 5936
+      "merged": 5205,
+      "open": 784,
+      "total": 5989
     },
     {
       "name": "pypto",
       "path": "cann/pypto",
-      "merged": 5286,
-      "open": 404,
-      "total": 5690
+      "merged": 5308,
+      "open": 393,
+      "total": 5701
     },
     {
       "name": "runtime",
       "path": "cann/runtime",
-      "merged": 4704,
-      "open": 737,
-      "total": 5441
+      "merged": 4725,
+      "open": 727,
+      "total": 5452
     },
     {
       "name": "hcomm",
       "path": "cann/hcomm",
-      "merged": 4077,
-      "open": 477,
-      "total": 4554
+      "merged": 4100,
+      "open": 481,
+      "total": 4581
     },
     {
       "name": "ge",
       "path": "cann/ge",
-      "merged": 3676,
-      "open": 279,
-      "total": 3955
+      "merged": 3691,
+      "open": 284,
+      "total": 3975
     },
     {
       "name": "cann-ops-competitions",
       "path": "cann/cann-ops-competitions",
-      "merged": 2713,
-      "open": 778,
-      "total": 3491
+      "merged": 2716,
+      "open": 841,
+      "total": 3557
     },
     {
       "name": "hccl",
       "path": "cann/hccl",
-      "merged": 2460,
-      "open": 323,
-      "total": 2783
+      "merged": 2473,
+      "open": 343,
+      "total": 2816
     },
     {
       "name": "graph-autofusion",
       "path": "cann/graph-autofusion",
-      "merged": 1917,
-      "open": 327,
-      "total": 2244
+      "merged": 1951,
+      "open": 323,
+      "total": 2274
     },
     {
       "name": "ops-cv",
       "path": "cann/ops-cv",
-      "merged": 2026,
-      "open": 209,
-      "total": 2235
+      "merged": 2047,
+      "open": 217,
+      "total": 2264
     },
     {
       "name": "pto-isa",
       "path": "cann/pto-isa",
-      "merged": 1657,
-      "open": 239,
-      "total": 1896
+      "merged": 1663,
+      "open": 236,
+      "total": 1899
     },
     {
       "name": "ascend-transformer-boost",
       "path": "cann/ascend-transformer-boost",
       "merged": 1642,
-      "open": 30,
-      "total": 1672
+      "open": 33,
+      "total": 1675
     },
     {
       "name": "catlass",
       "path": "cann/catlass",
-      "merged": 1455,
-      "open": 147,
-      "total": 1602
+      "merged": 1461,
+      "open": 151,
+      "total": 1612
     },
     {
       "name": "pypto-vscode",
@@ -122,99 +122,99 @@
     {
       "name": "cann-learning-hub",
       "path": "cann/cann-learning-hub",
-      "merged": 1012,
-      "open": 394,
+      "merged": 1013,
+      "open": 393,
       "total": 1406
     },
     {
       "name": "ops-blas",
       "path": "cann/ops-blas",
-      "merged": 1248,
-      "open": 118,
-      "total": 1366
-    },
-    {
-      "name": "hixl",
-      "path": "cann/hixl",
-      "merged": 1248,
-      "open": 69,
-      "total": 1317
+      "merged": 1267,
+      "open": 107,
+      "total": 1374
     },
     {
       "name": "cannbot-skills",
       "path": "cann/cannbot-skills",
-      "merged": 1160,
-      "open": 154,
-      "total": 1314
+      "merged": 1167,
+      "open": 159,
+      "total": 1326
+    },
+    {
+      "name": "hixl",
+      "path": "cann/hixl",
+      "merged": 1250,
+      "open": 70,
+      "total": 1320
     },
     {
       "name": "opbase",
       "path": "cann/opbase",
-      "merged": 897,
-      "open": 174,
-      "total": 1071
+      "merged": 902,
+      "open": 177,
+      "total": 1079
     },
     {
       "name": "torchtitan-npu",
       "path": "cann/torchtitan-npu",
-      "merged": 937,
-      "open": 107,
-      "total": 1044
+      "merged": 943,
+      "open": 110,
+      "total": 1053
+    },
+    {
+      "name": "ops-solver",
+      "path": "cann/ops-solver",
+      "merged": 933,
+      "open": 41,
+      "total": 974
     },
     {
       "name": "pypto-gym",
       "path": "cann/pypto-gym",
-      "merged": 770,
-      "open": 203,
-      "total": 973
+      "merged": 774,
+      "open": 200,
+      "total": 974
     },
     {
       "name": "community",
       "path": "cann/community",
-      "merged": 917,
-      "open": 53,
+      "merged": 918,
+      "open": 52,
       "total": 970
     },
     {
       "name": "asc-tools",
       "path": "cann/asc-tools",
-      "merged": 745,
-      "open": 200,
-      "total": 945
-    },
-    {
-      "name": "ops-solver",
-      "path": "cann/ops-solver",
-      "merged": 906,
-      "open": 39,
-      "total": 945
+      "merged": 750,
+      "open": 197,
+      "total": 947
     },
     {
       "name": "oam-tools",
       "path": "cann/oam-tools",
-      "merged": 780,
-      "open": 77,
-      "total": 857
+      "merged": 788,
+      "open": 74,
+      "total": 862
     },
     {
       "name": "shmem",
       "path": "cann/shmem",
-      "merged": 815,
+      "merged": 816,
       "open": 42,
-      "total": 857
+      "total": 858
     },
     {
       "name": "cann-recipes-infer",
       "path": "cann/cann-recipes-infer",
-      "merged": 673,
-      "open": 179,
-      "total": 852
+      "merged": 674,
+      "open": 183,
+      "total": 857
     },
     {
       "name": "metadef",
       "path": "cann/metadef",
-      "merged": 598,
-      "open": 176,
+      "merged": 599,
+      "open": 175,
       "total": 774
     },
     {
@@ -227,177 +227,177 @@
     {
       "name": "sip",
       "path": "cann/sip",
-      "merged": 535,
-      "open": 22,
-      "total": 557
+      "merged": 539,
+      "open": 23,
+      "total": 562
     },
     {
       "name": "cann-bench",
       "path": "cann/cann-bench",
-      "merged": 378,
-      "open": 174,
-      "total": 552
-    },
-    {
-      "name": "cann-samples",
-      "path": "cann/cann-samples",
-      "merged": 432,
-      "open": 108,
-      "total": 540
+      "merged": 385,
+      "open": 169,
+      "total": 554
     },
     {
       "name": "asc-comm",
       "path": "cann/asc-comm",
-      "merged": 428,
-      "open": 105,
-      "total": 533
+      "merged": 435,
+      "open": 110,
+      "total": 545
+    },
+    {
+      "name": "cann-samples",
+      "path": "cann/cann-samples",
+      "merged": 433,
+      "open": 107,
+      "total": 540
     },
     {
       "name": "ops-tensor",
       "path": "cann/ops-tensor",
-      "merged": 403,
-      "open": 116,
+      "merged": 407,
+      "open": 112,
       "total": 519
     },
     {
       "name": "ops-sparse",
       "path": "cann/ops-sparse",
-      "merged": 488,
-      "open": 28,
-      "total": 516
+      "merged": 496,
+      "open": 21,
+      "total": 517
     },
     {
       "name": "amct",
       "path": "cann/amct",
-      "merged": 470,
-      "open": 36,
-      "total": 506
-    },
-    {
-      "name": "ops-test-kit",
-      "path": "cann/ops-test-kit",
-      "merged": 340,
-      "open": 116,
-      "total": 456
+      "merged": 472,
+      "open": 35,
+      "total": 507
     },
     {
       "name": "ops-fft",
       "path": "cann/ops-fft",
-      "merged": 411,
-      "open": 43,
-      "total": 454
+      "merged": 430,
+      "open": 41,
+      "total": 471
+    },
+    {
+      "name": "ops-test-kit",
+      "path": "cann/ops-test-kit",
+      "merged": 342,
+      "open": 113,
+      "total": 455
     },
     {
       "name": "cannbot-dsl",
       "path": "cann/cannbot-dsl",
-      "merged": 323,
-      "open": 105,
-      "total": 428
+      "merged": 325,
+      "open": 109,
+      "total": 434
     },
     {
       "name": "cmake",
       "path": "cann/cmake",
-      "merged": 403,
-      "open": 23,
+      "merged": 408,
+      "open": 18,
       "total": 426
     },
     {
       "name": "cannbot",
       "path": "cann/cannbot",
-      "merged": 325,
-      "open": 85,
-      "total": 410
+      "merged": 333,
+      "open": 80,
+      "total": 413
     },
     {
       "name": "docs",
       "path": "cann/docs",
-      "merged": 330,
+      "merged": 332,
       "open": 56,
-      "total": 386
+      "total": 388
     },
     {
       "name": "ascend-boost-comm",
       "path": "cann/ascend-boost-comm",
-      "merged": 310,
-      "open": 8,
-      "total": 318
+      "merged": 313,
+      "open": 4,
+      "total": 317
     },
     {
       "name": "cann-recipes-train",
       "path": "cann/cann-recipes-train",
-      "merged": 242,
-      "open": 67,
+      "merged": 246,
+      "open": 63,
       "total": 309
-    },
-    {
-      "name": ".gitcode",
-      "path": "cann/.gitcode",
-      "merged": 269,
-      "open": 16,
-      "total": 285
     },
     {
       "name": "ops-gnn",
       "path": "cann/ops-gnn",
-      "merged": 264,
-      "open": 21,
-      "total": 285
+      "merged": 269,
+      "open": 18,
+      "total": 287
+    },
+    {
+      "name": ".gitcode",
+      "path": "cann/.gitcode",
+      "merged": 271,
+      "open": 15,
+      "total": 286
+    },
+    {
+      "name": "cannbot-knowledge",
+      "path": "cann/cannbot-knowledge",
+      "merged": 189,
+      "open": 87,
+      "total": 276
     },
     {
       "name": "pyasc",
       "path": "cann/pyasc",
       "merged": 234,
-      "open": 42,
-      "total": 276
+      "open": 40,
+      "total": 274
     },
     {
       "name": "release-management",
       "path": "cann/release-management",
-      "merged": 261,
-      "open": 13,
+      "merged": 262,
+      "open": 12,
       "total": 274
-    },
-    {
-      "name": "cannbot-knowledge",
-      "path": "cann/cannbot-knowledge",
-      "merged": 187,
-      "open": 84,
-      "total": 271
     },
     {
       "name": "asnumpy",
       "path": "cann/asnumpy",
       "merged": 130,
-      "open": 126,
-      "total": 256
-    },
-    {
-      "name": "cann-local-lm",
-      "path": "cann/cann-local-lm",
-      "merged": 141,
-      "open": 74,
-      "total": 215
+      "open": 127,
+      "total": 257
     },
     {
       "name": "cannbot-sentry",
       "path": "cann/cannbot-sentry",
-      "merged": 178,
-      "open": 36,
-      "total": 214
+      "merged": 185,
+      "open": 32,
+      "total": 217
+    },
+    {
+      "name": "cann-local-lm",
+      "path": "cann/cann-local-lm",
+      "merged": 145,
+      "open": 71,
+      "total": 216
     },
     {
       "name": "ops-ras",
       "path": "cann/ops-ras",
-      "merged": 118,
+      "merged": 120,
       "open": 86,
-      "total": 204
+      "total": 206
     },
     {
       "name": "catccos",
       "path": "cann/catccos",
-      "merged": 178,
+      "merged": 180,
       "open": 15,
-      "total": 193
+      "total": 195
     },
     {
       "name": "elec-ops-inspection",
@@ -410,64 +410,64 @@
       "name": "cann-recipes-embodied-ai",
       "path": "cann/cann-recipes-embodied-ai",
       "merged": 142,
-      "open": 44,
-      "total": 186
+      "open": 45,
+      "total": 187
     },
     {
       "name": "driver",
       "path": "cann/driver",
-      "merged": 170,
+      "merged": 174,
       "open": 13,
-      "total": 183
+      "total": 187
     },
     {
       "name": "asc-stl",
       "path": "cann/asc-stl",
-      "merged": 157,
-      "open": 22,
-      "total": 179
+      "merged": 158,
+      "open": 20,
+      "total": 178
+    },
+    {
+      "name": "its-trip-samples",
+      "path": "cann/its-trip-samples",
+      "merged": 153,
+      "open": 16,
+      "total": 169
     },
     {
       "name": "infrastructure",
       "path": "cann/infrastructure",
       "merged": 142,
-      "open": 20,
-      "total": 162
+      "open": 19,
+      "total": 161
     },
     {
       "name": "tensorflow",
       "path": "cann/tensorflow",
-      "merged": 127,
-      "open": 21,
-      "total": 148
-    },
-    {
-      "name": "its-trip-samples",
-      "path": "cann/its-trip-samples",
-      "merged": 104,
-      "open": 31,
-      "total": 135
+      "merged": 129,
+      "open": 20,
+      "total": 149
     },
     {
       "name": "gauss-splat",
       "path": "cann/gauss-splat",
-      "merged": 82,
-      "open": 49,
-      "total": 131
+      "merged": 83,
+      "open": 50,
+      "total": 133
     },
     {
       "name": "mat-chem-sim-pred",
       "path": "cann/mat-chem-sim-pred",
       "merged": 94,
-      "open": 37,
-      "total": 131
+      "open": 35,
+      "total": 129
     },
     {
       "name": "ops-collections",
       "path": "cann/ops-collections",
-      "merged": 117,
-      "open": 7,
-      "total": 124
+      "merged": 121,
+      "open": 4,
+      "total": 125
     },
     {
       "name": "ops-tilelang",
@@ -480,8 +480,8 @@
       "name": "cann-recipes-harmony-infer",
       "path": "cann/cann-recipes-harmony-infer",
       "merged": 82,
-      "open": 23,
-      "total": 105
+      "open": 24,
+      "total": 106
     },
     {
       "name": "crypto",
@@ -493,23 +493,23 @@
     {
       "name": "npu-simulator",
       "path": "cann/npu-simulator",
-      "merged": 84,
+      "merged": 85,
       "open": 14,
-      "total": 98
+      "total": 99
     },
     {
       "name": "atvoss",
       "path": "cann/atvoss",
       "merged": 41,
-      "open": 52,
-      "total": 93
+      "open": 53,
+      "total": 94
     },
     {
       "name": "cann-recipes-docs",
       "path": "cann/cann-recipes-docs",
-      "merged": 54,
-      "open": 36,
-      "total": 90
+      "merged": 57,
+      "open": 35,
+      "total": 92
     },
     {
       "name": "ops-multimodal-fusion",
@@ -522,8 +522,8 @@
       "name": "atvc",
       "path": "cann/atvc",
       "merged": 69,
-      "open": 13,
-      "total": 82
+      "open": 15,
+      "total": 84
     },
     {
       "name": "xla-npu",
@@ -536,15 +536,15 @@
       "name": "oil-gas-ops-prospect",
       "path": "cann/oil-gas-ops-prospect",
       "merged": 49,
-      "open": 28,
-      "total": 77
+      "open": 29,
+      "total": 78
     },
     {
       "name": "ops-rand",
       "path": "cann/ops-rand",
-      "merged": 36,
-      "open": 39,
-      "total": 75
+      "merged": 47,
+      "open": 31,
+      "total": 78
     },
     {
       "name": "asnumpy-docs",
@@ -575,6 +575,13 @@
       "total": 50
     },
     {
+      "name": "ops-df",
+      "path": "cann/ops-df",
+      "merged": 41,
+      "open": 5,
+      "total": 46
+    },
+    {
       "name": "cann-spack-package",
       "path": "cann/cann-spack-package",
       "merged": 41,
@@ -582,25 +589,25 @@
       "total": 45
     },
     {
-      "name": "ops-df",
-      "path": "cann/ops-df",
-      "merged": 41,
-      "open": 3,
-      "total": 44
+      "name": "mfg-ops-cax",
+      "path": "cann/mfg-ops-cax",
+      "merged": 5,
+      "open": 38,
+      "total": 43
     },
     {
       "name": "fin-recipes",
       "path": "cann/fin-recipes",
-      "merged": 33,
-      "open": 6,
+      "merged": 34,
+      "open": 5,
       "total": 39
     },
     {
-      "name": "mfg-ops-cax",
-      "path": "cann/mfg-ops-cax",
-      "merged": 5,
-      "open": 30,
-      "total": 35
+      "name": "asc-vscode",
+      "path": "cann/asc-vscode",
+      "merged": 24,
+      "open": 8,
+      "total": 32
     },
     {
       "name": "elec-ops-prediction",
@@ -615,13 +622,6 @@
       "merged": 8,
       "open": 23,
       "total": 31
-    },
-    {
-      "name": "asc-vscode",
-      "path": "cann/asc-vscode",
-      "merged": 23,
-      "open": 6,
-      "total": 29
     },
     {
       "name": "bio-ops-molecule",
@@ -645,6 +645,13 @@
       "total": 27
     },
     {
+      "name": "multimodal-ops",
+      "path": "cann/multimodal-ops",
+      "merged": 13,
+      "open": 14,
+      "total": 27
+    },
+    {
       "name": "fin-ops-lib",
       "path": "cann/fin-ops-lib",
       "merged": 22,
@@ -659,13 +666,6 @@
       "total": 25
     },
     {
-      "name": "multimodal-ops",
-      "path": "cann/multimodal-ops",
-      "merged": 13,
-      "open": 12,
-      "total": 25
-    },
-    {
       "name": "elec-ops-simulation",
       "path": "cann/elec-ops-simulation",
       "merged": 9,
@@ -675,9 +675,9 @@
     {
       "name": "embodied-manipulation",
       "path": "cann/embodied-manipulation",
-      "merged": 13,
+      "merged": 14,
       "open": 5,
-      "total": 18
+      "total": 19
     },
     {
       "name": "multimodal-samples",
@@ -697,10 +697,10 @@
       "name": "embodied-world-model",
       "path": "cann/embodied-world-model",
       "merged": 5,
-      "open": 1,
-      "total": 6
+      "open": 2,
+      "total": 7
     }
   ],
-  "unique_authors": 9645,
-  "generated_at": "2026-12-08"
+  "unique_authors": 9686,
+  "generated_at": "2026-12-09"
 }
